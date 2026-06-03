@@ -1,44 +1,70 @@
-# weather-frontend-m6
+# 🌦️ Clima en Chile
 
-This template should help get you started developing with Vue 3 in Vite.
+Aplicación SPA desarrollada con Vue 3 y Vue Router que permite consultar información meteorológica de distintas ciudades de Chile.
 
-## Recommended IDE Setup
+## Características
+* Navegación SPA mediante Vue Router.
+* Catálogo de ciudades chilenas.
+* Búsqueda de ciudades por nombre.
+* Visualización de condiciones climáticas.
+* Pronóstico extendido.
+* Diseño responsive con Bootstrap.
+* Consumo de datos mediante servicio meteorológico.
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+## Tecnologías utilizadas
+* Vue 3
+* Vue Router
+* Vite
+* Bootstrap 
+* Font Awesome
+* JavaScript ES6
 
-## Recommended Browser Setup
-
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
-
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
-
-```sh
+## Instalación
+Clonar el repositorio:
+```bash
+git clone URL_DEL_REPOSITORIO
+```
+Ingresar al proyecto:
+```bash
+cd app-de-clima
+```
+Instalar dependencias:
+```bash
 pnpm install
 ```
-
-### Compile and Hot-Reload for Development
-
-```sh
+Ejecutar servidor de desarrollo:
+```bash
 pnpm dev
 ```
-
-### Compile and Minify for Production
-
-```sh
-pnpm build
+Abrir en el navegador:
+```text
+http://localhost:3000
 ```
+https://github.com/sylvargar-del/-weather-frontend-m6
+## Estructura del proyecto
+  spa-manantial-paz/
+    │  └──assets
+    │      ├──data/ 
+    │      │    └── clima.json
+    │      └── js 
+    │          └──app.js
+    ├── src/
+    │     ├── router       
+    │     │     └──index.js 
+    │     ├── views           
+    │     │     ├──catalog.vue
+    │     │     ├──home.vue                  
+    │     │     └──product.vue                              
+    │     ├──App.vue         
+    │     └── main.js      
+    ├── index.html                    
+    ├──  vite.config.js
+    ├── package.json                               
+    ├──pnpm-lock.yaml
+    ├──vite.config.js
+    └──README.md
 
-### Lint with [ESLint](https://eslint.org/)
-
-```sh
-pnpm lint
-```
+## Autor
+Sylvia Varela
+## Licencia
+Proyecto desarrollado con fines académicos.
